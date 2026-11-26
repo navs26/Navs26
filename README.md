@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Sree
 
-<!--
-**navs26/Navs26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Data Science student interested in analytics, visualization, and solving real-world problems through data.
 
-Here are some ideas to get you started:
+### About Me
+- Currently learning and building practical projects
+- Interested in Business Intelligence and Data Analytics
+- Exploring tools to turn data into meaningful insights
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+- **AI-Powered Business Decision Intelligence Platform** — Interactive dashboard for sales analysis, business insights, and data-driven recommendations.
+
+### Currently Learning
+- Excel
+- Data Analytics
+- Dashboard Development
+
+
