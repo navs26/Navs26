@@ -1,4 +1,4 @@
-# Hi, I'm Sree
+# Hi, I'm  Navya Sree
 
 I'm a Data Science student interested in analytics, visualization, and solving real-world problems through data.
 
