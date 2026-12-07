@@ -9,7 +9,7 @@ I'm a Data Science student interested in analytics, visualization, and solving r
 
 ### Projects
 - **AI-Powered Business Decision Intelligence Platform** — Interactive dashboard for sales analysis, business insights, and data-driven recommendations.
-- - **Automated Predictive Machine Learning System** — An automated ML platform for dataset analysis, data preprocessing, model training, model comparison, performance evaluation, dynamic predictions, and PDF report generation.
+- **Automated Predictive Machine Learning System** — An automated ML platform for dataset analysis, data preprocessing, model training, model comparison, performance evaluation, dynamic predictions, and PDF report generation.
 
 ### Currently Learning
 - Excel
