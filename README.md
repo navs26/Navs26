@@ -12,8 +12,11 @@ I'm a Data Science student interested in analytics, visualization, and solving r
 - **Automated Predictive Machine Learning System** — An automated ML platform for dataset analysis, data preprocessing, model training, model comparison, performance evaluation, dynamic predictions, and PDF report generation.
 
 ### Currently Learning
-- Excel
-- Data Analytics
+- Excel and data analytics
+- python
+- machine learning
+- streamlit application development
 - Dashboard Development
+- git and github
 
 
